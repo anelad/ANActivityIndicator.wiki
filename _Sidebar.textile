@@ -1,6 +1,4 @@
-Class References
-***
-
+*Class References*
 asd
 asd
 asd
